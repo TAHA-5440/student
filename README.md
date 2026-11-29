@@ -17,11 +17,11 @@
 
 ## Tech Stack
 
-- **Frontend**: Next.js 14+, React 18, TypeScript/JavaScript
+- **Frontend**: Next.js 16, React 19, TypeScript/JavaScript
 - **Database**: Supabase (PostgreSQL)
 - **Authentication**: Clerk
 - **UI Components**: Custom Shadcn/UI components
-- **AI Integration**: OpenAI API
+- **AI Integration**: Google Gemini API
 - **Styling**: Tailwind CSS, PostCSS
 - **PDF Generation**: jsPDF, jsPDF-AutoTable
 - **Icons**: Lucide React
@@ -56,11 +56,11 @@ student/
 
 ### Prerequisites
 
-- Node.js 16+
+- Node.js 20.9+
 - npm or yarn
 - Supabase account
 - Clerk account
-- OpenAI API key
+- Google Gemini API key
 
 ### Installation
 
@@ -81,10 +81,10 @@ npm install
 
 ```
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_url
-NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_key
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY=your_supabase_publishable_key
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_key
 CLERK_SECRET_KEY=your_clerk_secret
-OPENAI_API_KEY=your_openai_key
+GEMINI_API_KEY=your_gemini_api_key
 ```
 
 4. **Run the development server**
